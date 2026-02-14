@@ -1,0 +1,8 @@
+{
+  "login": "Login",
+  "email": "Email",
+  "password": "Password",
+  "submit": "Submit",
+  "logout": "Logout",
+  "remember_me": "Remember me"
+}
